@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>État des lieux — Politique de confidentialité</title>
+<style>
+  :root {
+    --bg: #0b0c10;
+    --bg-elev: #15171d;
+    --text: #e8e9ee;
+    --text-dim: #9a9da8;
+    --accent: #7c9cff;
+    --border: #262933;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 0 0 8px;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0 0 4px;
+    letter-spacing: -0.01em;
+  }
+  .updated {
+    color: var(--text-dim);
+    font-size: 14px;
+    margin: 0 0 40px;
+  }
+  .card {
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 32px;
+  }
+  .card h2 {
+    font-size: 15px;
+    margin: 0 0 12px;
+    color: var(--accent);
+  }
+  .headline {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 8px;
+  }
+  h2.section {
+    font-size: 19px;
+    font-weight: 700;
+    margin: 40px 0 12px;
+    color: var(--text);
+  }
+  p, li { color: var(--text-dim); font-size: 15.5px; }
+  strong { color: var(--text); }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--text); font-weight: 600; }
+  td { color: var(--text-dim); }
+  .footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--text-dim);
+    font-size: 13px;
+  }
+  .badge-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 16px;
+  }
+  .badge {
+    background: rgba(124,156,255,0.12);
+    color: var(--accent);
+    border: 1px solid rgba(124,156,255,0.3);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f6f7fb;
+      --bg-elev: #ffffff;
+      --text: #14161c;
+      --text-dim: #5b5e6b;
+      --accent: #3a5ce5;
+      --border: #e4e6ee;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">État des lieux</p>
+  <h1>Politique de confidentialité</h1>
+  <p class="updated">Dernière mise à jour : 30 juillet 2026</p>
+
+  <div class="card">
+    <h2>L'essentiel, en une phrase</h2>
+    <p class="headline">État des lieux ne collecte, ne transmet ni ne stocke aucune de vos données personnelles sur un serveur.</p>
+    <p>Tout — vos biens, vos rapports, vos photos, vos signatures — reste exclusivement sur votre appareil. Il n'y a ni compte, ni connexion internet requise, ni SDK d'analyse d'audience.</p>
+    <div class="badge-row">
+      <span class="badge">Aucun compte</span>
+      <span class="badge">Aucun serveur</span>
+      <span class="badge">Aucun SDK d'analyse</span>
+      <span class="badge">100 % sur l'appareil</span>
+    </div>
+  </div>
+
+  <h2 class="section">1. Qui sommes-nous</h2>
+  <p>L'application <strong>État des lieux</strong> est éditée par un développeur indépendant. Pour toute question relative à cette politique, voir la section « Contact » ci-dessous.</p>
+
+  <h2 class="section">2. Données traitées par l'application</h2>
+  <p>L'application fonctionne <strong>100 % hors ligne</strong>, sans compte utilisateur ni serveur. Voici l'ensemble des données que l'application manipule :</p>
+  <table>
+    <tr><th>Donnée</th><th>Origine</th><th>Stockage</th><th>Transmise à un tiers ?</th></tr>
+    <tr><td>Adresse du bien, type de bien, référence de bail</td><td>Saisie manuelle</td><td>Sur l'appareil (SwiftData)</td><td>Non</td></tr>
+    <tr><td>Nom et coordonnées du bailleur et du locataire</td><td>Saisie manuelle</td><td>Sur l'appareil</td><td>Non</td></tr>
+    <tr><td>État des pièces et éléments</td><td>Saisie manuelle</td><td>Sur l'appareil</td><td>Non</td></tr>
+    <tr><td>Photos des pièces et éléments</td><td>Appareil photo / photothèque</td><td>Sur l'appareil</td><td>Non</td></tr>
+    <tr><td>Relevés de compteurs</td><td>Saisie manuelle</td><td>Sur l'appareil</td><td>Non</td></tr>
+    <tr><td>Nombre de clés et badges remis</td><td>Saisie manuelle</td><td>Sur l'appareil</td><td>Non</td></tr>
+    <tr><td>Signatures manuscrites</td><td>Capture à l'écran (PencilKit)</td><td>Sur l'appareil</td><td>Non</td></tr>
+    <tr><td>État d'achat (rapport débloqué, abonnement)</td><td>App Store / StoreKit</td><td>Sur l'appareil (UserDefaults)</td><td>Traité par Apple pour la transaction elle-même</td></tr>
+  </table>
+  <p><strong>Aucun compte n'est requis</strong> pour utiliser l'application. Il n'y a ni identifiant, ni mot de passe, ni profil utilisateur en ligne.</p>
+
+  <h2 class="section">3. Autorisations demandées</h2>
+  <p><strong>Appareil photo :</strong> utilisé uniquement pour photographier l'état des pièces et éléments lors de la réalisation d'un état des lieux. Les photos sont enregistrées directement dans le rapport, sur votre appareil.</p>
+  <p><strong>Photothèque :</strong> utilisée uniquement si vous choisissez d'illustrer un élément avec une photo existante, ou si vous choisissez d'enregistrer une photo prise dans l'application vers votre photothèque.</p>
+  <p>Vous pouvez retirer ces autorisations à tout moment dans Réglages iOS → État des lieux, sans affecter les rapports déjà créés.</p>
+
+  <h2 class="section">4. Achats intégrés (StoreKit)</h2>
+  <p>L'application propose un déblocage à l'unité (4,99 €) et un abonnement annuel (19,99 €/an) via le système d'achats intégrés d'Apple (StoreKit 2). Ces achats sont traités <strong>directement par Apple</strong> : votre moyen de paiement ne transite jamais par nos serveurs, car nous n'en avons pas.</p>
+  <p>Aucun identifiant publicitaire, aucun SDK d'analyse d'audience ni SDK publicitaire tiers n'est intégré. L'application n'utilise pas RevenueCat ni aucune solution tierce : la vérification d'achat repose uniquement sur l'API StoreKit 2 native d'Apple.</p>
+
+  <h2 class="section">5. Export et partage</h2>
+  <p>Lorsque vous exportez un rapport en PDF, celui-ci est généré localement sur votre appareil. Vous choisissez ensuite vous-même, via la feuille de partage standard d'iOS, où l'envoyer (AirDrop, e-mail, Fichiers/iCloud Drive, etc.). <strong>C'est vous, et vous seul, qui décidez de partager ce document</strong> — l'application ne transmet ni ne synchronise automatiquement aucune donnée.</p>
+
+  <h2 class="section">6. Conservation et suppression</h2>
+  <p>Vos rapports sont conservés sur votre appareil aussi longtemps que vous ne les supprimez pas vous-même. La désinstallation de l'application supprime l'ensemble des données locales, sauf sauvegarde iCloud/iTunes configurée par vous au niveau du système (hors du contrôle de l'application).</p>
+
+  <h2 class="section">7. Vos droits (RGPD)</h2>
+  <p>Aucune donnée personnelle n'étant transmise à, ni traitée par, l'éditeur de l'application ou un tiers, nous n'agissons pas en tant que responsable de traitement au sens du RGPD. Vos droits s'exercent donc directement <strong>par vous-même, sur votre appareil</strong> :</p>
+  <ul>
+    <li><strong>Accès et rectification</strong> : consultez et modifiez librement vos rapports dans l'application.</li>
+    <li><strong>Effacement</strong> : supprimez un rapport, un bien, ou désinstallez l'application.</li>
+    <li><strong>Portabilité</strong> : exportez vos rapports au format PDF à tout moment.</li>
+    <li><strong>Opposition/limitation</strong> : sans objet en l'absence de traitement par un tiers.</li>
+  </ul>
+  <p>Si vous partagez un rapport avec un bailleur ou un locataire, ce sont les règles de protection des données de ce destinataire qui s'appliquent ensuite au document — comme pour tout document papier ou PDF partagé par un autre moyen.</p>
+
+  <h2 class="section">8. Mineurs</h2>
+  <p>L'application n'est pas dirigée vers les enfants et ne collecte sciemment aucune donnée relative à des mineurs.</p>
+
+  <h2 class="section">9. Modifications de cette politique</h2>
+  <p>Cette politique peut être mise à jour en cas d'évolution de l'application. Toute évolution introduisant un traitement de données par un tiers (par exemple une synchronisation cloud optionnelle) fera l'objet d'une mise à jour explicite avant sa mise en place.</p>
+
+  <h2 class="section">10. Contact</h2>
+  <p>Pour toute question relative à la présente politique : <a href="mailto:1anfibi@gmail.com">1anfibi@gmail.com</a>.</p>
+
+  <div class="footer">
+    <em>Ce document est une aide à la mise en conformité, pas un avis juridique — faites-le relire pour votre juridiction.</em><br><br>
+    <a href="index.html">← Retour</a> &nbsp;·&nbsp; <a href="terms.html">Conditions d'utilisation</a>
+  </div>
+</div>
+</body>
+</html>
